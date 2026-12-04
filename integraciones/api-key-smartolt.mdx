@@ -1,0 +1,51 @@
+---
+title: "Cómo saco la API key de SmartOLT y la conecto con Inerxia"
+description: "En el video se muestra paso a paso cómo generar una API Key en SmartOLT y configurarla en Inerxia para poder gestionar ONT, cortes y reconexiones de los suscriptores."
+keywords: ["cómo obtener api key smartolt", "conectar smartolt con inerxia", "integrar smartolt en inerxia", "configurar api key para smartolt", "cortar reconectar servicio desde inerxia", "API Key", "SmartOLT", "Inerxia\",\"Integraciones\",\"Subdominio\",\"Read and Write\",\"Allowed IPS\",\"Data Restriction Group\",\"ONT\",\"corte de servicio\",\"reconexión\",\"gestión de ONU\",\"menú Settings\",\"pestaña APK\",\"generar clave\",\"copiar key\",\"conectar OLT\"]", "preguntas_tipicas", ":"]
+---
+
+Esta integración permite que Inerxia controle remotamente los equipos ONU de los clientes, automatizando procesos como cortes, reconexiones y gestión de ONT sin entrar a SmartOLT manualmente.
+
+<Frame>
+  <video controls className="w-full aspect-video rounded-xl" src="https://8opdyftpwmifyg2c.public.blob.vercel-storage.com/videos/api-key-smartolt.mp4"></video>
+</Frame>
+
+## Pasos
+
+<Steps>
+  <Step title="Paso 1">
+    Entra a tu SmartOLT con tu usuario y haz clic en Settings en el menú superior
+  </Step>
+  <Step title="Paso 2">
+    Selecciona General y luego la pestaña API key
+  </Step>
+  <Step title="Paso 3">
+    Haz clic en el botón azul Generate API key, elige Access Type Read and Write y deja Allowed IPs vacío; guarda la configuración
+  </Step>
+  <Step title="Paso 4">
+    En la lista de API keys, pulsa el botón verde de la fila de tu nueva key para copiarla
+  </Step>
+  <Step title="Paso 5">
+    En Inerxia abre el menú lateral, ve a Integraciones y selecciona la pestaña SmartOLT
+  </Step>
+  <Step title="Paso 6">
+    Introduce el subdominio de tu SmartOLT (la parte antes de .smartolt.com) y pega la API Key copiada
+  </Step>
+  <Step title="Paso 7">
+    Haz clic en Conectar SmartOLT para finalizar la integración
+  </Step>
+</Steps>
+
+## Ten en cuenta
+
+- Deja Allowed IPS vacío para que la key funcione desde cualquier IP
+- Selecciona Access Type Read and Write, es necesario para cortes y reconexiones
+- No compartas la API Key por chat o canales inseguros, da acceso total a tu red
+- Si usas Data Restriction Group, elige None para que Inerxia vea todas tus OLT
+- Guarda los cambios antes de copiar la key
+
+## Relacionado
+
+- [Qué integraciones tiene Inerxia](/integraciones/integraciones-inerxia): Explica otras integraciones disponibles en Inerxia
+- [Cómo asigno y desasigno una ONU](/red/asignar-onu): Muestra cómo gestionar ONT una vez la API está conectada
+- [Cómo veo a quién voy a cortar y reconectar](/red/cortes-reconexiones): Relaciona con la funcionalidad de cortar y reconectar que habilita la API

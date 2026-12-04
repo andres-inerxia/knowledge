@@ -1,0 +1,64 @@
+---
+title: "Cómo configuro la facturación electrónica"
+description: "El video muestra paso a paso cómo configurar el emisor, la resolución y las notas crédito/débito en el módulo de facturación electrónica, tanto en modo ensayo como en producción, para poder emitir facturas válidas ante la DIAN."
+keywords: ["cómo configurar facturación electrónica en Inerxia", "configurar datos del emisor factura DIAN", "pasos para pasar de ensayo a producción facturación electrónica", "configurar notas crédito y débito factura electrónica", "qué datos necesito para la resolución DIAN", "facturación electrónica", "DIAN", "modo ensayo", "modo producción", "IVA en planes", "emisor\",\"NIT\",\"prefijo de factura\",\"rango de numeración\",\"resolución DIAN\",\"clave técnica\",\"nota crédito\",\"nota débito\",\"plantilla de factura\",\"credencial del proveedor\",\"registro TIC\",\"instrucciones de pago\",\"municipio obligatorio"]
+---
+
+Es necesario para que tu ISP pueda generar facturas electrónicas con validez legal, cumplir con los requisitos de la DIAN y evitar rechazos o sanciones fiscales.
+
+<Frame>
+  <video controls className="w-full aspect-video rounded-xl" src="https://8opdyftpwmifyg2c.public.blob.vercel-storage.com/videos/configurar-facturacion-electronica.mp4"></video>
+</Frame>
+
+## Pasos
+
+<Steps>
+  <Step title="Paso 1">
+    En el menú izquierdo selecciona el módulo de facturación electrónica y haz clic en Configurar el emisor
+  </Step>
+  <Step title="Paso 2">
+    Marca o desmarca la casilla de precios con IVA y continúa para llenar los datos del emisor (tipo de documento, NIT, razón social, nombre comercial, municipio, dirección y correo opcionales)
+  </Step>
+  <Step title="Paso 3">
+    Llena los datos de la resolución: prefijo autorizado, número de resolución, clave técnica (obligatoria para producción), rango de numeración y fechas de vigencia
+  </Step>
+  <Step title="Paso 4">
+    La credencial del proveedor la carga Inerxia por ti: no tienes que hacer nada en ese cuadro
+  </Step>
+  <Step title="Paso 5">
+    Configura las notas crédito y débito ingresando prefijo, último número emitido y rango, y guarda cada una
+  </Step>
+  <Step title="Paso 6">
+    Completa la información que se muestra en la plantilla de factura (teléfono, sitio web, régimen fiscal, registro TIC e instrucciones de pago) y guarda
+  </Step>
+</Steps>
+
+## Ten en cuenta
+
+- Marca o desmarca la casilla de precios con IVA según corresponda; si tus planes ya incluyen IVA, déjala marcada.
+- El municipio es obligatorio; sin él la configuración no se guarda.
+- En modo producción la clave técnica es obligatoria; en ensayo es opcional pero deberás ingresarla antes de pasar a producción.
+- Configura correctamente prefijo, último número y rango tanto para facturas como para notas crédito y débito para evitar duplicados.
+- La credencial del proveedor la carga Inerxia automáticamente, no la ingreses manualmente.
+
+## Preguntas que suele hacer un cliente
+
+- ¿Dónde encuentro el módulo de facturación electrónica en Inerxia?
+- ¿Qué pasa si marco la casilla de precios con IVA y mis planes no la incluyen?
+- ¿Cuáles son los campos obligatorios al configurar el emisor?
+- ¿Necesito la clave técnica para trabajar en modo ensayo?
+- ¿Cómo ingreso el prefijo y rango de numeración de la resolución?
+- ¿Qué ocurre si no configuro las notas crédito y débito?
+- ¿Dónde cargo la credencial del proveedor?
+- ¿Cómo paso de modo ensayo a producción?
+- ¿Puedo editar los datos de la plantilla de factura después de guardarlos?
+- ¿Qué información debo poner en las instrucciones de pago?
+- ¿Por qué el municipio es obligatorio y qué pasa si lo dejo vacío?
+- ¿Cómo sé cuál es el número de resolución y el prefijo autorizado por la DIAN?
+
+## Relacionado
+
+- [Cómo genero facturas electrónicas](/facturacion/generar-facturas-electronicas): paso siguiente después de configurar para emitir facturas
+- [Cómo registro una nota crédito o débito](/facturacion/notas-credito-debito): explica en detalle el uso de notas crédito y débito que se configuran aquí
+- [Cómo cambio la numeración de las facturas electrónicas](/facturacion/cambiar-numeracion-facturas): relacionado con la numeración y rangos configurados en este video
+- [Cómo está organizado el módulo de facturación electrónica](/facturacion/organizacion-facturacion): describe la estructura del módulo donde se hace esta configuración

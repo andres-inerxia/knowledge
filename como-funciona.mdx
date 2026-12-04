@@ -1,0 +1,73 @@
+---
+title: "Cómo funciona la facturación en Inerxia"
+description: "El ciclo de un mes: del plan y el contrato al cobro, el recibo, la factura electrónica y el pago."
+keywords: ["ciclo de facturación", "cómo se factura", "cobro mensual", "recibo", "factura electrónica", "DIAN", "caja", "corte por mora"]
+---
+
+Cada mes, Inerxia hace lo mismo con cada contrato: crea lo que el cliente debe (el **cobro**), le manda la cuenta (el **recibo**), emite la **factura electrónica** ante la DIAN y espera el **pago**. Si el cliente no paga a tiempo y tienes activo el corte automático, Inerxia le corta el servicio y lo reconecta cuando paga.
+
+## El ciclo de un mes
+
+```mermaid
+flowchart LR
+  P[Plan<br/>precio e IVA] --> C[Contrato<br/>servicios y<br/>inicio de facturación]
+  C --> G[Generar cobros<br/>día programado<br/>en el calendario]
+  G --> R[Recibo<br/>cuenta de cobro<br/>por WhatsApp]
+  G --> F[Factura electrónica<br/>Emitir mes<br/>ante la DIAN]
+  R --> V{¿Pagó antes<br/>del vencimiento?}
+  V -- Sí --> K[Pago en Caja<br/>o en línea]
+  V -- No --> X[Corte automático<br/>si está activo]
+  X --> K
+  K --> Y[Reconexión<br/>al pagar]
+```
+
+## Las piezas
+
+<Steps>
+  <Step title="Plan">
+    Define el precio del servicio y si lleva IVA. Un contrato usa uno o varios planes. Ver [cómo creo un plan](/contratos/crear-plan) y [cómo configuro el IVA](/contratos/iva-plan).
+  </Step>
+  <Step title="Contrato">
+    Es el servicio en una dirección. Tiene sus servicios (cada uno con su plan y precio), su **inicio de facturación** y su estado. Una misma persona puede tener varios contratos. Ver [cómo creo un contrato](/contratos/crear-contrato).
+  </Step>
+  <Step title="Cobro">
+    Es lo que el cliente debe de un mes, o un cargo puntual. Los cobros del mes se crean con la acción **Generar cobros** del calendario de Cobros, en el día y la hora que programes. Ver [cómo programo mis cobros](/cobros/programar-cobros-facturar).
+  </Step>
+  <Step title="Recibo">
+    Es la cuenta de cobro que se le envía al cliente, normalmente por WhatsApp. También se programa en el calendario, con la acción **Recibos**. Ver [cómo configuro mi recibo](/cobros/configurar-recibo-cobro).
+  </Step>
+  <Step title="Factura electrónica">
+    Es el documento ante la DIAN. Se emite desde Facturación electrónica con **Emitir [mes]**, o se programa en el calendario con la acción **Facturas**. Las correcciones se hacen con notas crédito o débito. Ver [cómo genero facturas electrónicas](/facturacion/generar-facturas-electronicas).
+  </Step>
+  <Step title="Pago">
+    Se registra en **Caja**: buscas el contrato, marcas los meses que paga y eliges el medio de pago. También hay pagos parciales y adelantados. Ver [cómo registro un pago](/caja/registrar-pago).
+  </Step>
+</Steps>
+
+## Estados del contrato
+
+El estado del contrato decide si se le presta el servicio y si se le sigue facturando.
+
+| Estado | Qué hace |
+|---|---|
+| Activo | Reactiva los servicios suspendidos. |
+| Suspendido | Suspende los servicios activos. **Sigue facturando.** |
+| Cancelado | Cancela los servicios y las suscripciones. Las facturas abiertas se siguen cobrando. No tiene reversa. |
+| En instalación | Cambia el estado del contrato sin cambiar los servicios ni la facturación. |
+
+Cada empresa puede ponerles sus propios nombres (por ejemplo «Retiro de servicio» en lugar de «Cancelado»), pero siempre se comportan como uno de estos cuatro. Ver [cómo creo un estado de contrato](/contratos/crear-estado-contrato).
+
+## Acciones que hay que hacer con cuidado
+
+<Warning>
+  Estas acciones afectan a muchos clientes o no se pueden deshacer.
+</Warning>
+
+| Acción | Dónde | Por qué |
+|---|---|---|
+| Emitir [mes] | Facturación electrónica | Emite ante la DIAN todas las facturas pendientes de ese mes. |
+| Generar recibos de cobro | Facturación electrónica | Actúa sobre muchos documentos a la vez. |
+| Cambiar a Cancelado | Detalle del contrato | Cancela los servicios y no tiene reversa. |
+| Cambiar a Suspendido | Detalle del contrato | Corta el servicio pero sigue facturando. |
+| Cambiar monto | Caja | Rebaja lo que el cliente debe. |
+| Cortar automáticamente / Reconectar al pagar | Cortes y reconexiones › Configuración | Cambian el corte de toda la empresa desde la siguiente facturación. |

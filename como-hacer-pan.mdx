@@ -1,0 +1,35 @@
+---
+title: "Cómo hacer pan"
+description: "Página de prueba del centro de ayuda: receta básica de pan con un diagrama del proceso."
+---
+
+Esta es una página de prueba. Sirve para comprobar que el centro de ayuda muestra texto y diagramas, y que su MCP responde con este contenido.
+
+## Ingredientes
+
+- 500 g de harina de trigo
+- 300 ml de agua tibia
+- 10 g de sal
+- 7 g de levadura seca
+
+## Pasos
+
+1. Disuelve la levadura en el agua tibia y espera 5 minutos.
+2. Mezcla la harina con la sal y agrega el agua con la levadura.
+3. Amasa 10 minutos, hasta que la masa quede lisa y elástica.
+4. Deja reposar la masa tapada 1 hora, hasta que doble su tamaño.
+5. Dale forma, deja reposar 30 minutos más y hornea 35 minutos a 220 °C.
+
+## El proceso de un vistazo
+
+```mermaid
+flowchart LR
+  A[Mezclar] --> B[Amasar]
+  B --> C[Primer reposo<br/>1 hora]
+  C --> D[Formar]
+  D --> E[Segundo reposo<br/>30 min]
+  E --> F[Hornear<br/>35 min a 220 °C]
+  F --> G{¿Suena hueco<br/>al golpearlo?}
+  G -- Sí --> H[Listo]
+  G -- No --> F
+```

@@ -1,0 +1,62 @@
+---
+title: "Cómo activo el corte automático por mora"
+description: "En este video aprendes a configurar el corte automático por mora, definiendo cuántas facturas impagas y cuántos días de gracia activan el corte, y seleccionando si se corta la ONU, la IP o ambas. Una vez activado, Inerxia programa el corte cada vez que generas facturación sin intervención manual."
+keywords: ["cómo configurar corte automático por mora", "activar corte automático de clientes sin pagar", "reglas de corte por facturas impagas", "establecer días de gracia antes del corte", "qué hacer para cortar servicio automáticamente", "corte automático", "corte por mora", "facturas impagas", "días de gracia", "estado del contrato", "ONU", "IP", "cola del cliente", "historial de corridas", "configuración de cortes", "reconexión automática", "facturación periódica", "reglas de corte", "suspensión de servicio", "etiqueta de estado", "corte parcial"]
+---
+
+Porque automatiza la suspensión de servicio a clientes morosos, evitando cortes manuales y asegurando que la política de cobro se aplique de forma consistente y puntual.
+
+<Frame>
+  <video controls className="w-full aspect-video rounded-xl" src="https://8opdyftpwmifyg2c.public.blob.vercel-storage.com/videos/corte-automatico.mp4"></video>
+</Frame>
+
+## Pasos
+
+<Steps>
+  <Step title="Paso 1">
+    En el dashboard principal, lleva el mouse a la orilla izquierda para abrir el menú y selecciona "Cortes y reconexiones"
+  </Step>
+  <Step title="Paso 2">
+    Haz clic en el botón "Configuración" en la esquina superior derecha
+  </Step>
+  <Step title="Paso 3">
+    Define cuántas facturas sin pagar deben acumularse para cortar y los días de gracia después del vencimiento
+  </Step>
+  <Step title="Paso 4">
+    Elige el estado que tendrá el contrato cortado y si el corte se aplicará a la ONU, la IP o ambas
+  </Step>
+  <Step title="Paso 5">
+    Cuando las reglas estén listas, sube y activa la opción "cortar automáticamente" y guarda los cambios
+  </Step>
+</Steps>
+
+## Ten en cuenta
+
+- Necesitas que el contrato tenga asignada una ONU o una IP; de lo contrario Inerxia no podrá cortar y mostrará un aviso.
+- El máximo permitido es 2 facturas impagas y 60 días de gracia; valores fuera de estos rangos no se aceptan.
+- Revisa bien las reglas antes de activar el corte automático, ya que se aplicarán en cada ciclo de facturación.
+- Al activar, el corte se programa automáticamente cada vez que generas facturación; no hay retroceso para facturas ya vencidas.
+- El historial de corridas permite verificar qué contratos fueron cortados y cuándo.
+
+## Preguntas que suele hacer un cliente
+
+- ¿Cómo activo el corte automático para clientes morosos?
+- ¿Qué pasa si un contrato no tiene ONU o IP asignada?
+- ¿Cuántas facturas impagas puedo configurar antes de cortar?
+- ¿Cuál es el máximo de días de gracia que puedo establecer?
+- ¿Dónde elijo el estado que tendrá el contrato al cortarse?
+- ¿Puedo cortar solo la ONU, solo la IP o ambas?
+- ¿Cómo se programa el corte cuando genero la facturación?
+- ¿Dónde reviso el historial de los cortes ejecutados?
+- ¿Qué ocurre si activo el corte automático y luego cambio las reglas?
+- ¿Cómo desactivo el corte automático una vez activado?
+- ¿Se puede aplicar el corte automático a contratos ya vencidos?
+- ¿Qué hora se usa por defecto para ejecutar el corte automático?
+
+## Relacionado
+
+- [Cómo activo la reconexión automática cuando el cliente paga](/red/reconexion-automatica): Muestra cómo reconectar automáticamente a los clientes que pagan, paso posterior al corte automático
+- [Cómo veo a quién voy a cortar y reconectar](/red/cortes-reconexiones): Explica la vista donde se listan los contratos a cortar o reconectar, complementario al proceso de configuración
+- [Cómo asigno y desasigno una ONU](/red/asignar-onu): Habla de la asignación de ONU, requisito previo para que el corte automático funcione
+- [Cómo creo un contrato](/contratos/crear-contrato): Describe la creación de contratos, base para aplicar reglas de corte
+- [Cómo veo y edito los estados y la facturación](/contratos/estados-facturacion): Trata los estados de contrato, que se eligen al configurar el corte automático
