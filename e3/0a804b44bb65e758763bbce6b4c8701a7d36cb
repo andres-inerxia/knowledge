@@ -1,0 +1,19 @@
+docs.json
+  s_ec28f2e843b4bb::t_d5ebd749dfb41f 38,40-45
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "e30a804b44bb65e758763bbce6b4c8701a7d36cb",
+  "prompts": {},
+  "sessions": {
+    "s_ec28f2e843b4bb": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "cb5eb103-dd9b-401c-a10e-dc033a7f250c",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "andres-inerxia <andres@inerxia.co>"
+    }
+  }
+}
