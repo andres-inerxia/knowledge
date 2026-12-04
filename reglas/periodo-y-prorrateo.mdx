@@ -1,84 +1,36 @@
 ---
 title: "Periodo y prorrateo: cuánto se cobra en un mes"
-description: "Qué días cubre el cobro de un mes y cómo se calcula cuando el servicio no estuvo el mes completo."
-keywords: ["prorrateo", "prorratear", "días cobrados", "mes incompleto", "instalación a mitad de mes", "cancelación", "cambio de plan", "febrero", "día 31"]
+description: "Por qué a un cliente le salió menos de la tarifa: el mes va del 1 al 30 y solo se cobran los días con servicio."
+keywords: ["prorrateo", "me cobró menos", "cobro incompleto", "instalado a mitad de mes", "días cobrados", "día 31", "febrero", "por qué salió menos"]
 ---
 
-## Qué días cubre el cobro de un mes
+El cobro de un mes va del día 1 al 30. Si el servicio no estuvo el mes completo, se cobran solo los días con servicio: tarifa × días ÷ días del mes, redondeado hacia abajo.
 
-El cobro de un mes cubre **del día 1 al día 30**.
+## Paso a paso
 
-- **El día 31 nunca se cobra.** Ningún mes cobra más de 30 días.
-- **Febrero va del 1 al 28** (o al 29 en año bisiesto), con sus días reales.
+Para elegir qué casos se prorratean:
 
-## La fórmula
+1. Entra a **Contratos**.
+2. Abre la pestaña «Estados y facturación».
+3. Baja a «Prorrateo».
+4. Elige la opción de cada caso. Cada una trae su ejemplo.
+5. Haz clic en «Guardar regla».
 
-Si el servicio estuvo todo el periodo, paga la **tarifa completa**. Si estuvo solo una parte:
+Qué hace cada opción: [Reglas de prorrateo](/reglas/reglas-de-prorrateo).
 
-> **Valor = tarifa × días con servicio ÷ días del periodo**, redondeado hacia abajo.
+## Ejemplo
 
-Se redondea hacia abajo para que nadie pague un peso de más.
+Plan de $60.000, instalado el 10 de noviembre. Paga del 10 al 30: 21 de 30 días, $42.000. En el recibo y la factura la línea dice «PLAN 30 MEGAS (21 de 30 días, del 10 al 30 de noviembre)». Desde diciembre paga $60.000.
 
-**Ejemplos con una tarifa de $60.000:**
+## Ten en cuenta
 
-| Caso | Días que paga | Valor |
-|---|---|---|
-| Instalado el 10 de noviembre | Del 10 al 30: 21 de 30 | $42.000 |
-| Instalado el 1 de noviembre o antes | El mes completo | $60.000 |
-| Instalado el 10 de febrero | Del 10 al 28: 19 de 28 | $40.714 |
-| Instalado el 31 de octubre | Nada en octubre; noviembre completo | $0 y luego $60.000 |
+- El día 31 nunca se cobra.
+- Febrero cobra sus días reales: instalado el 10, paga 19 de 28 días, $40.714.
+- Un cambio de regla aplica a lo que se facture desde ahora; las facturas ya emitidas no cambian.
 
-En el recibo y en la factura, la línea prorrateada dice los días, por ejemplo: «PLAN 30 MEGAS (21 de 30 días, del 10 al 30 de noviembre)».
+## Preguntas frecuentes
 
-<div className="hidden md:block">
-
-```mermaid
-flowchart LR
-  A[Servicio del<br/>contrato] --> B{¿Estuvo todo<br/>el periodo?}
-  B -- Sí --> C[Tarifa completa]
-  B -- No --> D[Tarifa × días con servicio<br/>÷ días del periodo]
-  D --> E[Redondeo<br/>hacia abajo]
-```
-
-</div>
-
-<div className="md:hidden">
-
-```mermaid
-flowchart TD
-  A[Servicio del<br/>contrato] --> B{¿Estuvo todo<br/>el periodo?}
-  B -- Sí --> C[Tarifa completa]
-  B -- No --> D[Tarifa × días con servicio<br/>÷ días del periodo]
-  D --> E[Redondeo<br/>hacia abajo]
-```
-
-</div>
-
-## Las reglas que eliges tú
-
-En **Prorrateo** cada empresa decide qué casos se prorratean. Los cambios aplican a lo que se facture desde ese momento; las facturas ya emitidas no cambian.
-
-| Regla | Opción por defecto | La otra opción |
-|---|---|---|
-| **Instalación** | **Prorratear:** el primer mes cobra solo los días desde la instalación | **Mes completo desde el periodo siguiente:** el mes de la instalación no se cobra |
-| **Cancelación** | **Prorratear:** cobra solo los días usados hasta la cancelación | **No prorratear:** el mes facturado se cobra completo y un mes sin facturar no se cobra |
-| **Días sin servicio** (cortes y reconexiones) | **No descontar:** se cobra según el estado del contrato el día de la generación | **Cobrar solo días con servicio** |
-| **Cambio de precio a mitad de mes** | **Todo el mes al precio nuevo** | **Partir el mes por días:** cada tramo a su precio; el día del cambio va al precio anterior |
-| **Cobro al reconectar** | **En la siguiente factura:** los días se suman a la próxima | **Factura inmediata:** sale una factura aparte el día de la reconexión |
-
-**Ejemplos con $60.000, si eliges prorratear:**
-
-- **Cancela el 12 de noviembre:** paga del 1 al 12, 12 de 30 días: $24.000.
-- **Cortado el 10 y reconectado el 20, con «Cobrar solo días con servicio»:** paga del 1 al 9 y del 20 al 30, 20 de 30 días: $40.000.
-- **Pasa de $50.000 a $60.000 el 6 de noviembre, con «Partir el mes por días»:** del 1 al 6 a $50.000 ($10.000) y del 7 al 30 a $60.000 ($48.000): $58.000.
-
-## Preguntas que suele hacer un cliente
-
-- «¿Por qué a este cliente le salió menos de la tarifa?» → Su servicio empezó dentro del mes y se prorrateó.
-- «Mis meses tienen 31 días, ¿se cobra el 31?» → No, el periodo llega hasta el día 30.
-- «¿Cómo hago para que el mes de instalación no se cobre?» → En **Prorrateo**, Instalación: **Mes completo desde el periodo siguiente**.
-
-## Relacionado
-
-- [Mes de cobro](/reglas/mes-de-cobro)
-- [Cuándo empieza a cobrarse un contrato](/reglas/cuando-empieza-a-cobrar)
+- «¿Por qué a este cliente le salió menos de la tarifa?» → Su servicio empezó dentro del mes y se cobraron solo esos días.
+- «¿Se cobra el día 31?» → No, el mes llega hasta el 30.
+- «Lo instalaron el 31 de octubre, ¿qué paga?» → Nada en octubre; noviembre completo.
+- «¿Cómo hago para no cobrar el mes de instalación?» → En «Prorrateo», Instalación: «Mes completo desde el periodo siguiente».

@@ -1,57 +1,33 @@
 ---
-title: "Fecha de vencimiento"
-description: "Cómo se calcula el día límite de pago de los cobros que crea la generación del mes."
-keywords: ["vencimiento", "vence", "fecha límite de pago", "día de vencimiento", "fecha de pago"]
+title: "Límite de pago: hasta cuándo se paga un cobro"
+description: "Cómo se calcula la fecha de vencimiento de los cobros del mes y por qué a veces cae en el mes siguiente."
+keywords: ["vencimiento", "vence", "fecha límite de pago", "límite de pago", "hasta cuándo paga", "día de pago", "me salió vencido el mes siguiente"]
 ---
 
-La **fecha de vencimiento** es el día límite para pagar. Solo dice hasta cuándo se paga; no cambia qué días cubre el cobro.
+El límite de pago es el día hasta el que el cliente paga sin quedar vencido. Cae la siguiente vez que llega el día que elegiste, contando desde el día después del Generar.
 
-## Cómo se calcula
+## Paso a paso
 
-Al programar la generación de cobros eliges un **día de vencimiento**, del 1 al 28. Inerxia pone como vencimiento **la siguiente vez que llega ese día después de generar**.
+1. Entra a **Cobros** › «Calendario».
+2. Abre el día del «Generar».
+3. En «Límite de pago», elige un día del 1 al 28.
 
-**Ejemplos con día de vencimiento 10:**
+## Ejemplo
 
-| Se genera el | Vence el |
-|---|---|
-| 25 de noviembre | 10 de diciembre |
-| 1 de diciembre | 10 de diciembre |
-| 10 de diciembre | 10 de enero (el mismo día no cuenta) |
+Con límite de pago el día 10:
 
-<div className="hidden md:block">
-
-```mermaid
-flowchart LR
-  G[Día de generación] --> Q{¿Ya pasó el día<br/>de vencimiento<br/>este mes?}
-  Q -- No --> A[Vence este mes]
-  Q -- Sí o es hoy --> B[Vence el mes siguiente]
-```
-
-</div>
-
-<div className="md:hidden">
-
-```mermaid
-flowchart TD
-  G[Día de generación] --> Q{¿Ya pasó el día<br/>de vencimiento<br/>este mes?}
-  Q -- No --> A[Vence este mes]
-  Q -- Sí o es hoy --> B[Vence el mes siguiente]
-```
-
-</div>
+- Se genera el 25 de noviembre → vence el 10 de diciembre.
+- Se genera el 1 de diciembre → vence el 10 de diciembre.
+- Se genera el 10 de diciembre → vence el 10 de enero: el mismo día no cuenta.
 
 ## Ten en cuenta
 
-- **El día de vencimiento llega hasta el 28** para que exista en todos los meses, febrero incluido.
-- **Si se genera tarde, se cuenta desde el día real.** Así un mes atrasado nunca nace ya vencido.
-- **La fecha de corte sale del vencimiento:** vencimiento más los días de gracia que configures en Cortes.
+- Llega hasta el 28 para que exista en todos los meses, febrero incluido.
+- Si generas tarde, cuenta desde el día real: un mes atrasado nunca nace vencido.
+- La suspensión sale de aquí: límite de pago más los días de gracia de [Corte y reconexión](/reglas/corte-y-reconexion).
 
-## Preguntas que suele hacer un cliente
+## Preguntas frecuentes
 
-- «Generé el 10 y me salió vencimiento al mes siguiente, ¿está mal?» → No: el día de generación no cuenta, así que pasa al 10 del mes siguiente.
-- «¿Puedo poner vencimiento el 30?» → No, el máximo es 28.
-
-## Relacionado
-
-- [Corte y reconexión](/reglas/corte-y-reconexion)
-- [Mes de cobro](/reglas/mes-de-cobro)
+- «Generé el 10 y venció al mes siguiente, ¿está mal?» → No: el día del Generar no cuenta.
+- «¿Puedo poner el límite el 30?» → No, el máximo es el 28.
+- «¿El límite cambia los días que cubre el cobro?» → No, solo dice hasta cuándo se paga.

@@ -1,59 +1,39 @@
 ---
 title: "Mes de cobro: anticipado o en curso"
-description: "Qué mes le cobra a cada contrato la generación de cobros: el mismo mes en que se genera o el siguiente."
-keywords: ["mes de cobro", "mes anticipado", "mes en curso", "mes vencido", "prepago", "facturación anticipada", "qué mes se cobra"]
+description: "Por qué a un cliente le salió el cobro de diciembre cuando se generó noviembre: cada contrato elige qué mes paga."
+keywords: ["mes de cobro", "mes anticipado", "mes en curso", "mes vencido", "pago por adelantado", "me salió diciembre", "qué mes se cobra"]
 ---
 
-Cada contrato tiene un **Mes de cobro**. Dice qué mes le cobra la generación de cobros cuando corre.
+Cada contrato tiene un «Mes de cobro». Dice qué mes le cobra el Generar: «Mes en curso» cobra el mismo mes y «Mes anticipado» cobra el mes siguiente.
 
-| Mes de cobro | Qué cobra la generación de noviembre | Cuándo se usa |
-|---|---|---|
-| **Mes en curso** (el que viene por defecto) | El cobro de **noviembre** | El cliente paga el mes que está usando |
-| **Mes anticipado** | El cobro de **diciembre** | El cliente paga por adelantado el mes que viene |
+## Paso a paso
 
-<div className="hidden md:block">
+Para un contrato:
 
-```mermaid
-flowchart LR
-  G[Generación de cobros<br/>en noviembre] --> C{Mes de cobro<br/>del contrato}
-  C -- Mes en curso --> N[Cobro de noviembre]
-  C -- Mes anticipado --> D[Cobro de diciembre]
-```
+1. Entra a **Contratos** y abre el contrato.
+2. Haz clic en «Editar contrato».
+3. Cambia «Mes de cobro» y haz clic en «Guardar».
 
-</div>
+Para varios a la vez:
 
-<div className="md:hidden">
+1. Entra a **Contratos** y selecciona los contratos.
+2. Haz clic en «Marcar mes anticipado» o «Marcar mes en curso».
 
-```mermaid
-flowchart TD
-  G[Generación de cobros<br/>en noviembre] --> C{Mes de cobro<br/>del contrato}
-  C -- Mes en curso --> N[Cobro de noviembre]
-  C -- Mes anticipado --> D[Cobro de diciembre]
-```
+## Ejemplo
 
-</div>
-
-## Cómo se cambia
-
-- **Uno por uno:** en la ficha del contrato, campo **Mes de cobro**.
-- **Varios a la vez:** en la lista de contratos, selecciona los contratos y usa **Marcar mes anticipado** o **Marcar mes en curso**.
-
-Cada cambio queda en el historial del contrato, con el valor de antes y el de después.
+El Generar de noviembre corre el 25 de noviembre. A un contrato en «Mes en curso» le sale el cobro de noviembre. A uno en «Mes anticipado» le sale el de diciembre.
 
 ## Ten en cuenta
 
-- **Una empresa puede mezclar los dos.** Cada contrato lleva el suyo; no es una opción de toda la organización.
-- **Un contrato anticipado que empieza en diciembre ya se cobra en la generación de noviembre**, porque esa generación le cobra diciembre.
-- **Cambiar el Mes de cobro no toca lo ya generado.** Solo cambia lo que cobren las próximas generaciones.
-- **Mes en curso antes se llamaba «Mes vencido».** Es el mismo valor con otro nombre.
+- Cada contrato lleva el suyo: una empresa puede mezclar los dos.
+- Cambiarlo no toca lo ya generado; aplica desde el próximo Generar.
+- Si pasas un contrato a «Mes anticipado» después del Generar del mes, el mes siguiente no lo cobra ningún Generar: queda en «Sin cobro».
 
-## Preguntas que suele hacer un cliente
+## Preguntas frecuentes
 
-- «Mis clientes pagan por adelantado, ¿qué elijo?» → **Mes anticipado**.
-- «Generé noviembre y a unos les salió diciembre, ¿por qué?» → Esos contratos están en **Mes anticipado**.
-- «¿Puedo tener unos contratos anticipados y otros no?» → Sí, el Mes de cobro es por contrato.
+- «Mis clientes pagan por adelantado, ¿qué elijo?» → «Mes anticipado».
+- «Generé noviembre y a unos les salió diciembre, ¿por qué?» → Están en «Mes anticipado».
+- «Un contrato anticipado empieza en diciembre, ¿se cobra en noviembre?» → Sí: el Generar de noviembre le cobra diciembre.
+- «¿Qué era "Mes vencido"?» → El nombre anterior de «Mes en curso».
 
-## Relacionado
-
-- [Periodo y prorrateo](/reglas/periodo-y-prorrateo)
-- [Fecha de vencimiento](/reglas/vencimiento)
+Cada cambio queda en el historial del contrato.

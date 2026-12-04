@@ -23,9 +23,14 @@
         "pages": [
           "reglas/mes-de-cobro",
           "reglas/periodo-y-prorrateo",
+          "reglas/reglas-de-prorrateo",
           "reglas/vencimiento",
           "reglas/cuando-empieza-a-cobrar",
-          "reglas/corte-y-reconexion"
+          "reglas/corte-y-reconexion",
+          "reglas/generar-cobros-del-mes",
+          "reglas/estados-del-contrato",
+          "reglas/recibo-y-factura",
+          "reglas/caja-y-anticipos"
         ]
       },
       {

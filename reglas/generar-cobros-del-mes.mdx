@@ -1,0 +1,38 @@
+---
+title: "Generar: cómo salen los cobros del mes"
+description: "Qué hace el Generar, a quién le cobra, a quién salta y por qué un cliente no recibió cobro este mes."
+keywords: ["generar cobros", "generar deuda", "cobros del mes", "corrida", "no le salió cobro", "deuda arrastrada", "saldo a favor", "programar cobros", "generar a mano"]
+---
+
+El Generar crea en una sola pasada el cobro del mes de cada contrato activo, con la suma de sus servicios. Si el cliente debía meses anteriores, ese saldo se suma al cobro nuevo.
+
+## Paso a paso
+
+1. Entra a **Cobros** › «Calendario».
+2. Abre el día del «Generar».
+3. Revisa que tenga «Límite de pago».
+4. Haz clic en «Generar ahora», o en «Programar…» para que corra a una hora.
+
+## Ejemplo
+
+Plan de $60.000. El cliente no pagó noviembre ($50.000). El Generar de diciembre anula ese cobro viejo y saca uno solo de $110.000, con un solo link de pago.
+
+## Ten en cuenta
+
+- Avisa a caja antes: un pago registrado mientras se genera puede quedar en el mes equivocado.
+- Corre una vez por mes: si ya se generó, avisa «Los cobros de ese mes ya se generaron».
+- Los suspendidos no se cobran, salvo que «Días sin servicio» esté en «Cobrar solo días con servicio».
+
+## A quién salta
+
+- «Ya tiene cobro este mes».
+- «Arranca después del corte»: instalación pendiente, meses gratis, inicio futuro o ya facturado por el sistema anterior. Ver [Cuándo empieza a cobrarse](/reglas/cuando-empieza-a-cobrar).
+- Contratos en Gratis. Si su inicio de facturación ya llegó, pasan a activo y sí reciben cobro.
+
+Si el cliente tiene saldo a favor, se descuenta. Si cubre todo, el cobro sale ya pagado y sin link.
+
+## Preguntas frecuentes
+
+- «Un cliente activado después del Generar no tiene cobro, ¿qué hago?» → En **Facturación electrónica** › «Nueva factura», cóbrale el mes.
+- «¿Puede salirle doble el mes?» → No: a quien ya tiene cobro del mes, el Generar lo salta.
+- «¿Por qué el cobro es mayor que la tarifa?» → Trae la deuda de meses anteriores.
