@@ -1,0 +1,44 @@
+reglas/caja-y-anticipos.mdx
+  s_784b81abf8eb0f::t_743dfff1e53428 1-13,15-33
+  s_784b81abf8eb0f::t_0b98d847393cd9 14
+reglas/estados-del-contrato.mdx
+  s_784b81abf8eb0f::t_ae9cb83313d0e1 1-21,23-39
+  s_784b81abf8eb0f::t_ed250f958ce08d 22
+reglas/corte-y-reconexion.mdx
+  s_784b81abf8eb0f::t_9a81830ee410c7 2-4,7,9,11-15,17,19,21,23,27-29,31,33-35
+reglas/vencimiento.mdx
+  s_784b81abf8eb0f::t_f06dff0750f7fb 2-4,7,9,11-13,15,17,19-21,25-27,29,31-33
+reglas/cuando-empieza-a-cobrar.mdx
+  s_784b81abf8eb0f::t_b95cb64f4bf7be 3-4,7,9,11,13-14,16,18-20,22,24,26-27,31-33,35,37-38
+reglas/mes-de-cobro.mdx
+  s_784b81abf8eb0f::t_91997d040aec8c 14-15
+  s_784b81abf8eb0f::t_516ca69da66254 3-4,7,9,11,13,17,19-20,22,24,28-30,32,34-37,39
+reglas/generar-cobros-del-mes.mdx
+  s_784b81abf8eb0f::t_8f533b09637d49 1-22,24-35,38
+  s_784b81abf8eb0f::t_77a9aa0e0d799c 23,36-37
+reglas/periodo-y-prorrateo.mdx
+  s_784b81abf8eb0f::t_89d5ccb3bb1f9f 3-4,7,9,11,13-17,19,21,23,25,27-29,31,33-36
+reglas/reglas-de-prorrateo.mdx
+  s_784b81abf8eb0f::t_e005f78458081e 1-39
+reglas/recibo-y-factura.mdx
+  s_784b81abf8eb0f::t_4c47c807bfea20 1-13,16-31
+  s_784b81abf8eb0f::t_bd4e759bab00a3 14-15
+docs.json
+  s_784b81abf8eb0f::t_281e90a52bfa13 26,29-33
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "dd751050f8aea84025f1b19beb2a8fdab2b112bc",
+  "prompts": {},
+  "sessions": {
+    "s_784b81abf8eb0f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e66cc75a-507a-404f-b129-650f7198def8",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "andres-inerxia <andres@inerxia.co>"
+    }
+  }
+}
