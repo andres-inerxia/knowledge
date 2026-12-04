@@ -1,0 +1,72 @@
+---
+title: "Cuándo empieza a cobrarse un contrato"
+description: "Por qué un contrato nuevo no sale en la generación de cobros: instalación pendiente, meses gratis o un mes que ya cobró el sistema anterior."
+keywords: ["inicio de facturación", "meses gratis", "facturado hasta", "contrato no se cobró", "no salió en la generación", "migración"]
+---
+
+Un contrato se cobra desde su **inicio de facturación**. Si en la generación de cobros un contrato no sale, casi siempre es por uno de estos cuatro motivos.
+
+| Motivo | Qué pasa | Desde cuándo se cobra |
+|---|---|---|
+| **Instalación pendiente** | El contrato todavía no tiene inicio de facturación | Cuando se instala o se le pone la fecha |
+| **Meses gratis** | La promoción de meses gratis aún no termina | El día 1 del mes en que acaba la promoción |
+| **Inicio de facturación futuro** | Tiene una fecha de inicio que todavía no llega | Desde esa fecha |
+| **Facturado hasta** | El sistema anterior ya cobró ese periodo (contratos migrados) | El día siguiente a «Facturado hasta» |
+
+## Meses gratis
+
+La regla de meses gratis tiene tres datos:
+
+- un **día límite** de firma (del 1 al 28);
+- los **meses gratis si firma hasta ese día**;
+- los **meses gratis si firma después**.
+
+El mes de la firma cuenta como uno de los meses gratis. El cobro empieza el **día 1** del mes que resulta.
+
+**Ejemplo:** día límite 5, 1 mes gratis si firma hasta el 5 y 2 meses si firma después.
+
+| Firma | Empieza a cobrarse |
+|---|---|
+| 3 de septiembre | 1 de octubre |
+| 12 de septiembre | 1 de noviembre |
+
+<div className="hidden md:block">
+
+```mermaid
+flowchart LR
+  F[Firma del<br/>contrato] --> D{¿Firmó hasta<br/>el día límite?}
+  D -- Sí --> A[Meses gratis<br/>si firma hasta ese día]
+  D -- No --> B[Meses gratis<br/>si firma después]
+  A --> I[Inicio de facturación:<br/>día 1 del mes resultante]
+  B --> I
+```
+
+</div>
+
+<div className="md:hidden">
+
+```mermaid
+flowchart TD
+  F[Firma del<br/>contrato] --> D{¿Firmó hasta<br/>el día límite?}
+  D -- Sí --> A[Meses gratis<br/>si firma hasta ese día]
+  D -- No --> B[Meses gratis<br/>si firma después]
+  A --> I[Inicio de facturación:<br/>día 1 del mes resultante]
+  B --> I
+```
+
+</div>
+
+## Ten en cuenta
+
+- **Un contrato con varios servicios empieza a cobrarse con su servicio más temprano.** Los demás se suman cuando les llega su fecha.
+- **Si el inicio cae dentro del mes, ese mes se prorratea**, según tu regla de Instalación en Prorrateo.
+
+## Preguntas que suele hacer un cliente
+
+- «Creé el contrato y no salió en la generación, ¿por qué?» → Revisa su inicio de facturación: puede tener meses gratis, una fecha futura o la instalación pendiente.
+- «Migré clientes que ya habían pagado noviembre, ¿se les cobra otra vez?» → No, si tienen «Facturado hasta» el 30 de noviembre empiezan a cobrarse en diciembre.
+
+## Relacionado
+
+- [Periodo y prorrateo](/reglas/periodo-y-prorrateo)
+- [Meses gratis](/contratos/meses-gratis)

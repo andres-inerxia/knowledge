@@ -1,0 +1,59 @@
+---
+title: "Mes de cobro: anticipado o en curso"
+description: "Qué mes le cobra a cada contrato la generación de cobros: el mismo mes en que se genera o el siguiente."
+keywords: ["mes de cobro", "mes anticipado", "mes en curso", "mes vencido", "prepago", "facturación anticipada", "qué mes se cobra"]
+---
+
+Cada contrato tiene un **Mes de cobro**. Dice qué mes le cobra la generación de cobros cuando corre.
+
+| Mes de cobro | Qué cobra la generación de noviembre | Cuándo se usa |
+|---|---|---|
+| **Mes en curso** (el que viene por defecto) | El cobro de **noviembre** | El cliente paga el mes que está usando |
+| **Mes anticipado** | El cobro de **diciembre** | El cliente paga por adelantado el mes que viene |
+
+<div className="hidden md:block">
+
+```mermaid
+flowchart LR
+  G[Generación de cobros<br/>en noviembre] --> C{Mes de cobro<br/>del contrato}
+  C -- Mes en curso --> N[Cobro de noviembre]
+  C -- Mes anticipado --> D[Cobro de diciembre]
+```
+
+</div>
+
+<div className="md:hidden">
+
+```mermaid
+flowchart TD
+  G[Generación de cobros<br/>en noviembre] --> C{Mes de cobro<br/>del contrato}
+  C -- Mes en curso --> N[Cobro de noviembre]
+  C -- Mes anticipado --> D[Cobro de diciembre]
+```
+
+</div>
+
+## Cómo se cambia
+
+- **Uno por uno:** en la ficha del contrato, campo **Mes de cobro**.
+- **Varios a la vez:** en la lista de contratos, selecciona los contratos y usa **Marcar mes anticipado** o **Marcar mes en curso**.
+
+Cada cambio queda en el historial del contrato, con el valor de antes y el de después.
+
+## Ten en cuenta
+
+- **Una empresa puede mezclar los dos.** Cada contrato lleva el suyo; no es una opción de toda la organización.
+- **Un contrato anticipado que empieza en diciembre ya se cobra en la generación de noviembre**, porque esa generación le cobra diciembre.
+- **Cambiar el Mes de cobro no toca lo ya generado.** Solo cambia lo que cobren las próximas generaciones.
+- **Mes en curso antes se llamaba «Mes vencido».** Es el mismo valor con otro nombre.
+
+## Preguntas que suele hacer un cliente
+
+- «Mis clientes pagan por adelantado, ¿qué elijo?» → **Mes anticipado**.
+- «Generé noviembre y a unos les salió diciembre, ¿por qué?» → Esos contratos están en **Mes anticipado**.
+- «¿Puedo tener unos contratos anticipados y otros no?» → Sí, el Mes de cobro es por contrato.
+
+## Relacionado
+
+- [Periodo y prorrateo](/reglas/periodo-y-prorrateo)
+- [Fecha de vencimiento](/reglas/vencimiento)

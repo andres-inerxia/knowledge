@@ -1,0 +1,76 @@
+---
+title: "Corte y reconexión"
+description: "Cuándo Inerxia corta un contrato por falta de pago y cuándo lo reconecta."
+keywords: ["corte", "corte por mora", "suspensión", "reconexión", "reconectar", "días de gracia", "fecha de corte", "abono"]
+---
+
+## Cuándo se corta
+
+Un contrato se corta cuando cumple la **regla de corte** en su **fecha de corte**.
+
+- **Fecha de corte** = fecha de vencimiento + los **días de gracia** que configures en Cortes.
+- **Regla de corte** = un número de **facturas vencidas** sin pagar. Opcionalmente le sumas un **saldo vencido mínimo** en pesos, combinado con «y» o con «o».
+
+**Ejemplos de regla:**
+
+- **1 factura vencida:** se corta con la primera factura sin pagar.
+- **2 facturas vencidas o más de $100.000:** se corta con cualquiera de las dos condiciones.
+- **2 facturas vencidas y más de $100.000:** se corta solo si se cumplen las dos.
+
+Al cortar, el contrato pasa a **suspendido** y, si tiene equipo conectado a Inerxia, se suspende también en la red.
+
+<div className="hidden md:block">
+
+```mermaid
+flowchart LR
+  V[Vencimiento] --> G[+ días de gracia]
+  G --> F[Fecha de corte]
+  F --> R{¿Cumple la<br/>regla de corte?}
+  R -- Sí --> S[Suspendido]
+  R -- No --> A[Sigue activo]
+  S --> P[Paga]
+  P --> Q{¿Todavía cumple<br/>la regla?}
+  Q -- No --> C[Reconectado]
+  Q -- Sí --> S
+```
+
+</div>
+
+<div className="md:hidden">
+
+```mermaid
+flowchart TD
+  V[Vencimiento] --> G[+ días de gracia]
+  G --> F[Fecha de corte]
+  F --> R{¿Cumple la<br/>regla de corte?}
+  R -- Sí --> S[Suspendido]
+  R -- No --> A[Sigue activo]
+  S --> P[Paga]
+  P --> Q{¿Todavía cumple<br/>la regla?}
+  Q -- No --> C[Reconectado]
+  Q -- Sí --> S
+```
+
+</div>
+
+## Cuándo se reconecta
+
+- **Al pagar, si tienes activa la reconexión automática.** Inerxia reconecta solo cuando, descontado el pago, el contrato **ya no cumple** la regla de corte.
+- **Con un abono en Caja**, marcando «Mantener el servicio». Aplica la misma condición: si después del abono todavía cumple la regla, **no se reconecta** y la caja lo avisa en pantalla.
+- **A mano, desde la página de Cortes.** Ahí reconectas cualquier contrato suspendido, deba o no: es decisión de quien opera.
+
+## Ten en cuenta
+
+- **El corte manual desde Cortes** solo aplica a contratos activos con al menos una factura vencida.
+- **Un abono no revive un contrato cancelado.** Eso se decide a mano.
+- **Los días que estuvo cortado** se cobran o no según tu regla de **Días sin servicio** en Prorrateo.
+
+## Preguntas que suele hacer un cliente
+
+- «El cliente pagó y no se reconectó, ¿por qué?» → Todavía debe lo suficiente para cumplir la regla de corte, o la reconexión automática está apagada.
+- «¿Puedo darles unos días más antes de cortar?» → Sí, con los días de gracia en Cortes.
+
+## Relacionado
+
+- [Fecha de vencimiento](/reglas/vencimiento)
+- [Periodo y prorrateo](/reglas/periodo-y-prorrateo)

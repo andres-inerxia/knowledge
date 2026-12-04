@@ -19,6 +19,16 @@
         ]
       },
       {
+        "group": "Reglas de facturación",
+        "pages": [
+          "reglas/mes-de-cobro",
+          "reglas/periodo-y-prorrateo",
+          "reglas/vencimiento",
+          "reglas/cuando-empieza-a-cobrar",
+          "reglas/corte-y-reconexion"
+        ]
+      },
+      {
         "group": "Contratos y planes",
         "pages": [
           "contratos/crear-plan",
