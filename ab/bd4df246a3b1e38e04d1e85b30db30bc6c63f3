@@ -1,0 +1,30 @@
+docs.json
+  s_2cde0f127c6cd5::t_93fc006b729e22 22-30
+  s_2cde0f127c6cd5::t_c1d6ec48f13bf4 21
+reglas/cuando-empieza-a-cobrar.mdx
+  s_2cde0f127c6cd5::t_93fc006b729e22 1-72
+reglas/vencimiento.mdx
+  s_2cde0f127c6cd5::t_93fc006b729e22 1-57
+reglas/mes-de-cobro.mdx
+  s_2cde0f127c6cd5::t_93fc006b729e22 1-59
+reglas/corte-y-reconexion.mdx
+  s_2cde0f127c6cd5::t_93fc006b729e22 1-76
+reglas/periodo-y-prorrateo.mdx
+  s_2cde0f127c6cd5::t_93fc006b729e22 1-84
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "abbd4df246a3b1e38e04d1e85b30db30bc6c63f3",
+  "prompts": {},
+  "sessions": {
+    "s_2cde0f127c6cd5": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e9daba4b-aba8-4698-a2d2-a2c53bb5894c",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "andres-inerxia <andres@inerxia.co>"
+    }
+  }
+}
