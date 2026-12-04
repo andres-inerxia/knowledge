@@ -22,6 +22,8 @@ Esta es una página de prueba. Sirve para comprobar que el centro de ayuda muest
 
 ## El proceso de un vistazo
 
+<div className="hidden md:block">
+
 ```mermaid
 flowchart LR
   A[Mezclar] --> B[Amasar]
@@ -33,3 +35,21 @@ flowchart LR
   G -- Sí --> H[Listo]
   G -- No --> F
 ```
+
+</div>
+
+<div className="md:hidden">
+
+```mermaid
+flowchart TD
+  A[Mezclar] --> B[Amasar]
+  B --> C[Primer reposo<br/>1 hora]
+  C --> D[Formar]
+  D --> E[Segundo reposo<br/>30 min]
+  E --> F[Hornear<br/>35 min a 220 °C]
+  F --> G{¿Suena hueco<br/>al golpearlo?}
+  G -- Sí --> H[Listo]
+  G -- No --> F
+```
+
+</div>

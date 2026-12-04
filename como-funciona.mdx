@@ -8,6 +8,8 @@ Cada mes, Inerxia hace lo mismo con cada contrato: crea lo que el cliente debe (
 
 ## El ciclo de un mes
 
+<div className="hidden md:block">
+
 ```mermaid
 flowchart LR
   P[Plan<br/>precio e IVA] --> C[Contrato<br/>servicios y<br/>inicio de facturación]
@@ -20,6 +22,25 @@ flowchart LR
   X --> K
   K --> Y[Reconexión<br/>al pagar]
 ```
+
+</div>
+
+<div className="md:hidden">
+
+```mermaid
+flowchart TD
+  P[Plan<br/>precio e IVA] --> C[Contrato<br/>servicios y<br/>inicio de facturación]
+  C --> G[Generar cobros<br/>día programado<br/>en el calendario]
+  G --> R[Recibo<br/>cuenta de cobro<br/>por WhatsApp]
+  G --> F[Factura electrónica<br/>Emitir mes<br/>ante la DIAN]
+  R --> V{¿Pagó antes<br/>del vencimiento?}
+  V -- Sí --> K[Pago en Caja<br/>o en línea]
+  V -- No --> X[Corte automático<br/>si está activo]
+  X --> K
+  K --> Y[Reconexión<br/>al pagar]
+```
+
+</div>
 
 ## Las piezas
 
