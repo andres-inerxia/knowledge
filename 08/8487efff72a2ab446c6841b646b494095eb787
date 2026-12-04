@@ -1,0 +1,39 @@
+evals/run.py
+  s_784b81abf8eb0f::t_74504477a2de94 1-56
+docs.json
+  s_784b81abf8eb0f::t_5e466e80c328d8 24
+evals/preguntas.json
+  s_784b81abf8eb0f::t_c23ba3c3628f11 1-30
+reglas/mes-de-cobro.mdx
+  s_784b81abf8eb0f::t_5e466e80c328d8 42-45
+reglas/ciclo-de-cobro.mdx
+  s_784b81abf8eb0f::t_d63c3704228253 1-32
+reglas/corte-y-reconexion.mdx
+  s_784b81abf8eb0f::t_5e466e80c328d8 33-34
+.mintignore
+  s_784b81abf8eb0f::t_331068fe4e368d 8-10
+glosario.mdx
+  s_784b81abf8eb0f::t_5e466e80c328d8 4,19-32
+reglas/recibo-y-factura.mdx
+  s_784b81abf8eb0f::t_5e466e80c328d8 19,29
+reglas/caja-y-anticipos.mdx
+  s_784b81abf8eb0f::t_5e466e80c328d8 31
+AGENTS.md
+  s_784b81abf8eb0f::t_2061bb233699e8 1,3-4,6,8,10-11,13-19,21,23-29,31-33,35,37-51
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "088487efff72a2ab446c6841b646b494095eb787",
+  "prompts": {},
+  "sessions": {
+    "s_784b81abf8eb0f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e66cc75a-507a-404f-b129-650f7198def8",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "andres-inerxia <andres@inerxia.co>"
+    }
+  }
+}
