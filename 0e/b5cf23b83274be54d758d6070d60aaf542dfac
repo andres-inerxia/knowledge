@@ -1,0 +1,21 @@
+como-funciona.mdx
+  s_ec28f2e843b4bb::t_21227aaea7a540 11-12,26-44
+como-hacer-pan.mdx
+  s_ec28f2e843b4bb::t_7099a53ff462a2 25-26,38-55
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "0eb5cf23b83274be54d758d6070d60aaf542dfac",
+  "prompts": {},
+  "sessions": {
+    "s_ec28f2e843b4bb": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "cb5eb103-dd9b-401c-a10e-dc033a7f250c",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "andres-inerxia <andres@inerxia.co>"
+    }
+  }
+}
