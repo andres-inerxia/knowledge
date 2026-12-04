@@ -1,37 +1,51 @@
-> **First-time setup**: Customize this file for your project. Prompt the user to customize this file for their project.
-> If you can run shell commands, run `mint instructions` before any Mintlify task. It prints current guidance for this CLI version. Check it before:
-> - building automations, CI, or scripts for these docs (Mintlify has built-in automations, Autopilot, and CI checks)
-> - changing who can read the docs, publishing, custom domains, or AI and agent features (MCP, llms.txt, skill.md, assistant)
->
-> If `mint` is not installed or says "Unknown command", run `npx mint@latest instructions`.
-> For broader Mintlify product knowledge, install the Mintlify skill: `npx skills add https://mintlify.com/docs`
+# Inerxia help center: how to write it
 
-# Documentation project instructions
+Readers are ISP staff (cashiers, customer success, managers) and the docs assistant that answers them.
+Pages are in Spanish. These instructions are in English; follow them in every page.
 
-## About this project
+Run `mint instructions` before Mintlify-specific work (CI, publishing, MCP, assistant settings).
 
-- This is a documentation site built on [Mintlify](https://mintlify.com)
-- Pages are MDX files with YAML frontmatter
-- Configuration lives in `docs.json`
-- Use the Mintlify MCP server, `https://mcp.mintlify.com`, to edit content and settings via MCP
-- Use the Mintlify docs MCP server, `https://www.mintlify.com/docs/mcp`, to query information about using Mintlify via MCP
+## How the assistant reads the docs
 
-## Terminology
+The search behind the web assistant and the MCP (`https://inerxia.mintlify.app/mcp`) returns
+**sections**, not pages: one `##` section at a time. Write so that every section answers on its own.
 
-{/* Add product-specific terms and preferred usage */}
-{/* Example: Use "workspace" not "project", "member" not "user" */}
+- Each section repeats the name of the setting it talks about. Never "esto" or "ahí" pointing to
+  another section.
+- A limit always comes with its alternative, in the same sentence: "X no se puede; para lograrlo,
+  haz Y".
+- Questions are written in the client's words, with the answer next to them ("«El cliente pagó y
+  sigue sin internet» → …"). Add the phrases clients really use to `keywords`.
+- When a client phrase can mean two settings («cobro el 5»), say so and say what to ask.
 
-## Style preferences
+## Page shape
 
-{/* Add any project-specific style rules below */}
+1. First paragraph: what it is or does, in one or two sentences. It starts with the result.
+2. `## Paso a paso`: numbered, one click or action per step, with the exact path
+   (`**Cobros** › «Calendario»`).
+3. `## Ejemplo`: a real case with date, code or name, and amount (`$73.043`, dot for thousands).
+4. `## Ten en cuenta`: at most 3 one-line bullets.
+5. `## Lo que no se puede, y qué hacer`: when there is a limit clients run into.
+6. `## Preguntas frecuentes`: client question → one-line answer.
 
-- Use active voice and second person ("you")
-- Keep sentences concise — one idea per sentence
-- Use sentence case for headings
-- Bold for UI elements: Click **Settings**
-- Code formatting for file names, commands, paths, and code references
+About 250 words per page. If it does not fit, split it into two pages.
+A diagram only if it saves text, in two versions: `<div className="hidden md:block">` with
+`flowchart LR` and `<div className="md:hidden">` with `flowchart TD`.
 
-## Content boundaries
+## Words
 
-{/* Define what should and shouldn't be documented */}
-{/* Example: Don't document internal admin features */}
+- Screen and button names go between « » and are copied from the platform's Spanish texts
+  (`app_ui-yarvis_ai/src/shared/locales/es` on `origin/main`). Never invent one.
+- Menu entries in bold: **Contratos**, **Caja**, **Cobros**.
+- Short sentences. No technical language: no API, endpoint, error code, table or provider name.
+- Rules come from the code (`yumeru-backend`), not from memory.
+- Scenario pages (`reglas/ciclo-de-cobro`) are the entry point; screen pages link to them.
+  Client phrases and what they mean in Inerxia live in `glosario.mdx`.
+
+## Before publishing
+
+1. `mint broken-links` with no errors.
+2. `python3 evals/run.py --verbose`: the question bank in `evals/preguntas.json` runs against the
+   live MCP. Add every question a client asked that the docs answered badly, with the page and the
+   fact that answers it. The search index updates a minute or two after the deploy.
+3. Commit in English, push to `main`, wait for the "Mintlify Deployment" check to be green.

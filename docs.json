@@ -21,6 +21,7 @@
       {
         "group": "Reglas de facturación",
         "pages": [
+          "reglas/ciclo-de-cobro",
           "reglas/mes-de-cobro",
           "reglas/periodo-y-prorrateo",
           "reglas/reglas-de-prorrateo",
