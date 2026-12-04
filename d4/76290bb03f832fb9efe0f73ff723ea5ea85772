@@ -1,0 +1,188 @@
+agentes/crear-agente.mdx
+  s_ec28f2e843b4bb::t_2dc3e887e7e39d 1-64
+campanas/montar-campana.mdx
+  s_ec28f2e843b4bb::t_2dc3e887e7e39d 1-64
+resultados/reporte-del-dia.mdx
+  s_ec28f2e843b4bb::t_2dc3e887e7e39d 1-60
+equipo/crear-cuenta.mdx
+  s_ec28f2e843b4bb::t_2dc3e887e7e39d 1-65
+inventario/ubicaciones-inventario.mdx
+  s_ec28f2e843b4bb::t_2dc3e887e7e39d 1-60
+integraciones/conectar-claude.mdx
+  s_ec28f2e843b4bb::t_2dc3e887e7e39d 1-66
+cobros/calendario-cobros.mdx
+  s_ec28f2e843b4bb::t_2dc3e887e7e39d 64-68
+  s_ec28f2e843b4bb::t_7015ae207c773b 1-63
+contratos/contratos-por-plan.mdx
+  s_ec28f2e843b4bb::t_2dc3e887e7e39d 65
+  s_ec28f2e843b4bb::t_9fe354f7e50dd4 1-64
+resultados/crear-reportes.mdx
+  s_ec28f2e843b4bb::t_2dc3e887e7e39d 1-48
+campanas/crear-plantilla-campana.mdx
+  s_ec28f2e843b4bb::t_2dc3e887e7e39d 1-64
+equipo/invitar-usuarios-org.mdx
+  s_ec28f2e843b4bb::t_2dc3e887e7e39d 1-59
+red/asignar-onu.mdx
+  s_ec28f2e843b4bb::t_2dc3e887e7e39d 1-55
+caja/historial.mdx
+  s_ec28f2e843b4bb::t_2dc3e887e7e39d 61-62
+  s_ec28f2e843b4bb::t_7f76f30dfd1d55 1-60,63-64
+cobros/plantilla-whatsapp-factura-pdf.mdx
+  s_ec28f2e843b4bb::t_2dc3e887e7e39d 64-66
+  s_ec28f2e843b4bb::t_036f2b0a2b8430 1-63,67
+como-funciona.mdx
+  s_ec28f2e843b4bb::t_2e5ba7bf644092 1-73
+index.mdx
+  s_ec28f2e843b4bb::t_2e5ba7bf644092 2-3,6,8-27
+campanas/limpiar-base-datos.mdx
+  s_ec28f2e843b4bb::t_2dc3e887e7e39d 1-58
+agentes/probar-agente.mdx
+  s_ec28f2e843b4bb::t_2dc3e887e7e39d 1-61
+campanas/crear-editar-contacto.mdx
+  s_ec28f2e843b4bb::t_2dc3e887e7e39d 1-67
+contratos/crear-estado-contrato.mdx
+  s_ec28f2e843b4bb::t_2dc3e887e7e39d 64
+  s_ec28f2e843b4bb::t_9979fb0e2cb6de 1-63,65-66
+equipo/que-ve-cada-rol.mdx
+  s_ec28f2e843b4bb::t_2dc3e887e7e39d 1-62
+integraciones/integraciones-inerxia.mdx
+  s_ec28f2e843b4bb::t_2dc3e887e7e39d 1-62
+contratos/exportar-contratos.mdx
+  s_ec28f2e843b4bb::t_2dc3e887e7e39d 59
+  s_ec28f2e843b4bb::t_03fd0d8a2b697f 1-58,60
+campanas/explicacion-llamadas-simultaneas.mdx
+  s_ec28f2e843b4bb::t_2dc3e887e7e39d 1-57
+campanas/agregar-contratos-campana.mdx
+  s_ec28f2e843b4bb::t_2dc3e887e7e39d 1-68
+contratos/plantilla-contrato.mdx
+  s_ec28f2e843b4bb::t_2dc3e887e7e39d 57
+  s_ec28f2e843b4bb::t_3f5222e60adb49 1-56
+red/corte-automatico.mdx
+  s_ec28f2e843b4bb::t_2dc3e887e7e39d 1-62
+contratos/crear-plan.mdx
+  s_ec28f2e843b4bb::t_2dc3e887e7e39d 66
+  s_ec28f2e843b4bb::t_3a9449a20daa0d 1-65
+integraciones/api-key-smartolt.mdx
+  s_ec28f2e843b4bb::t_2dc3e887e7e39d 1-51
+equipo/consumo-plan.mdx
+  s_ec28f2e843b4bb::t_2dc3e887e7e39d 1-65
+cobros/programar-cobros-facturar.mdx
+  s_ec28f2e843b4bb::t_2dc3e887e7e39d 63-65
+  s_ec28f2e843b4bb::t_29ddbddb3fa383 1-62
+tickets/estados-ticket.mdx
+  s_ec28f2e843b4bb::t_2dc3e887e7e39d 1-55
+agentes/ver-llamada-agente-soporte.mdx
+  s_ec28f2e843b4bb::t_2dc3e887e7e39d 1-62
+cobros/ver-metricas-cobros.mdx
+  s_ec28f2e843b4bb::t_2dc3e887e7e39d 63-64
+  s_ec28f2e843b4bb::t_49d017c2ec5d7f 1-62,65
+tickets/asignar-ticket.mdx
+  s_ec28f2e843b4bb::t_2dc3e887e7e39d 1-56
+equipo/logo-nombre-empresa.mdx
+  s_ec28f2e843b4bb::t_2dc3e887e7e39d 1-62
+caja/registrar-pago-adelantado.mdx
+  s_ec28f2e843b4bb::t_2dc3e887e7e39d 61
+  s_ec28f2e843b4bb::t_99e61784087376 1-60
+equipo/entrar-inerxia.mdx
+  s_ec28f2e843b4bb::t_2dc3e887e7e39d 1-63
+campanas/subir-base-datos.mdx
+  s_ec28f2e843b4bb::t_2dc3e887e7e39d 1-51
+tickets/crear-ticket.mdx
+  s_ec28f2e843b4bb::t_2dc3e887e7e39d 1-60
+glosario.mdx
+  s_ec28f2e843b4bb::t_2e5ba7bf644092 1-18
+docs.json
+  s_ec28f2e843b4bb::t_2dc3e887e7e39d 22-66,83,85-88,92-100,122-149
+  s_ec28f2e843b4bb::t_ebbf861a65baea 155,184
+  s_ec28f2e843b4bb::t_2e5ba7bf644092 4,6-8,14,17-21,67-82,84,89-91,101-121,150-154,158,167-168,170
+campanas/explicacion-reintentos.mdx
+  s_ec28f2e843b4bb::t_2dc3e887e7e39d 1-55
+contratos/crear-contrato.mdx
+  s_ec28f2e843b4bb::t_2dc3e887e7e39d 70
+  s_ec28f2e843b4bb::t_7e03c2b7c5feab 1-69
+equipo/roles.mdx
+  s_ec28f2e843b4bb::t_2dc3e887e7e39d 1-62
+red/cortes-reconexiones.mdx
+  s_ec28f2e843b4bb::t_2dc3e887e7e39d 1-64
+contratos/editar-contrato.mdx
+  s_ec28f2e843b4bb::t_2dc3e887e7e39d 49
+  s_ec28f2e843b4bb::t_a7e1ce643fe7e4 1-48,50-52
+equipo/inerxia-en-el-celular.mdx
+  s_ec28f2e843b4bb::t_2dc3e887e7e39d 1-63
+integraciones/metodo-pago-meta.mdx
+  s_ec28f2e843b4bb::t_2dc3e887e7e39d 1-60
+caja/registrar-pago.mdx
+  s_ec28f2e843b4bb::t_2dc3e887e7e39d 46
+  s_ec28f2e843b4bb::t_cc73570648ddcc 1-45
+resultados/orquestacion.mdx
+  s_ec28f2e843b4bb::t_2dc3e887e7e39d 1-67
+tickets/asuntos-ticket.mdx
+  s_ec28f2e843b4bb::t_2dc3e887e7e39d 1-62
+agentes/usar-buzon.mdx
+  s_ec28f2e843b4bb::t_2dc3e887e7e39d 1-68
+inventario/usar-inventario.mdx
+  s_ec28f2e843b4bb::t_2dc3e887e7e39d 1-66
+integraciones/vincular-whatsapp.mdx
+  s_ec28f2e843b4bb::t_2dc3e887e7e39d 1-64
+agentes/crear-agente-texto.mdx
+  s_ec28f2e843b4bb::t_2dc3e887e7e39d 1-68
+caja/resumen-exportar-caja.mdx
+  s_ec28f2e843b4bb::t_2dc3e887e7e39d 62-63
+  s_ec28f2e843b4bb::t_08c75204968ff9 1-61
+red/reconexion-automatica.mdx
+  s_ec28f2e843b4bb::t_2dc3e887e7e39d 1-61
+campanas/plantillas-whatsapp.mdx
+  s_ec28f2e843b4bb::t_2dc3e887e7e39d 1-61
+como-hacer-pan.mdx
+  s_ec28f2e843b4bb::t_ebbf861a65baea 1-35
+cobros/configurar-recibo-cobro.mdx
+  s_ec28f2e843b4bb::t_2dc3e887e7e39d 62-63
+  s_ec28f2e843b4bb::t_3a976d5542954c 1-61,64
+contratos/estados-facturacion.mdx
+  s_ec28f2e843b4bb::t_2dc3e887e7e39d 67
+  s_ec28f2e843b4bb::t_43bd3eca489ed6 1-66
+caja/anular-pago.mdx
+  s_ec28f2e843b4bb::t_7c2b6ac3313188 1-68
+caja/cobro-unico-caja.mdx
+  s_ec28f2e843b4bb::t_4edfd400d7fc25 1-50
+caja/registrar-pago-parcial.mdx
+  s_ec28f2e843b4bb::t_1f3cdb30cd3e09 1-55
+cobros/lista-cobros.mdx
+  s_ec28f2e843b4bb::t_a17a683322ee78 1-62
+contratos/filtrar-contratos.mdx
+  s_ec28f2e843b4bb::t_7c2767e0f6da6a 2-4,7,9-11,13,16-17,19-20,22-32,36-55,57-58
+contratos/iva-plan.mdx
+  s_ec28f2e843b4bb::t_1d1e87a7df1d64 1-67
+contratos/meses-gratis.mdx
+  s_ec28f2e843b4bb::t_5790e58948cdea 1-50
+facturacion/cambiar-numeracion-facturas.mdx
+  s_ec28f2e843b4bb::t_640c98aeddd655 1-65
+facturacion/configurar-facturacion-electronica.mdx
+  s_ec28f2e843b4bb::t_36386eb4d6a118 1-64
+facturacion/excel-facturacion-externa.mdx
+  s_ec28f2e843b4bb::t_0e20f665c286bb 1-62
+facturacion/exportar-facturacion-externa.mdx
+  s_ec28f2e843b4bb::t_3114908f06470d 1-60
+facturacion/generar-facturas-electronicas.mdx
+  s_ec28f2e843b4bb::t_965d85420e9973 1-60
+facturacion/notas-credito-debito.mdx
+  s_ec28f2e843b4bb::t_708ae1dc6aa4b1 1-64
+facturacion/organizacion-facturacion.mdx
+  s_ec28f2e843b4bb::t_9180faf1ad7c71 1-68
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "d476290bb03f832fb9efe0f73ff723ea5ea85772",
+  "prompts": {},
+  "sessions": {
+    "s_ec28f2e843b4bb": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "cb5eb103-dd9b-401c-a10e-dc033a7f250c",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "andres-inerxia <andres@inerxia.co>"
+    }
+  }
+}
