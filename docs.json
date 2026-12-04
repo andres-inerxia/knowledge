@@ -19,51 +19,6 @@
         ]
       },
       {
-        "group": "Entra y arma tu equipo",
-        "pages": [
-          "equipo/crear-cuenta",
-          "equipo/invitar-usuarios-org",
-          "equipo/roles",
-          "equipo/inerxia-en-el-celular",
-          "equipo/entrar-inerxia",
-          "equipo/consumo-plan",
-          "equipo/que-ve-cada-rol",
-          "equipo/logo-nombre-empresa"
-        ]
-      },
-      {
-        "group": "Crea y prueba tu agente",
-        "pages": [
-          "agentes/crear-agente",
-          "agentes/crear-agente-texto",
-          "agentes/probar-agente",
-          "agentes/usar-buzon",
-          "agentes/ver-llamada-agente-soporte"
-        ]
-      },
-      {
-        "group": "Prepara tu campaña",
-        "pages": [
-          "campanas/plantillas-whatsapp",
-          "campanas/crear-editar-contacto",
-          "campanas/subir-base-datos",
-          "campanas/agregar-contratos-campana",
-          "campanas/limpiar-base-datos",
-          "campanas/explicacion-reintentos",
-          "campanas/explicacion-llamadas-simultaneas",
-          "campanas/montar-campana",
-          "campanas/crear-plantilla-campana"
-        ]
-      },
-      {
-        "group": "Mide los resultados",
-        "pages": [
-          "resultados/crear-reportes",
-          "resultados/reporte-del-dia",
-          "resultados/orquestacion"
-        ]
-      },
-      {
         "group": "Contratos y planes",
         "pages": [
           "contratos/crear-plan",
@@ -80,21 +35,14 @@
         ]
       },
       {
-        "group": "Red y equipos",
+        "group": "Cobros",
         "pages": [
-          "red/asignar-onu",
-          "red/cortes-reconexiones",
-          "red/corte-automatico",
-          "red/reconexion-automatica"
-        ]
-      },
-      {
-        "group": "Tickets",
-        "pages": [
-          "tickets/crear-ticket",
-          "tickets/asignar-ticket",
-          "tickets/estados-ticket",
-          "tickets/asuntos-ticket"
+          "cobros/plantilla-whatsapp-factura-pdf",
+          "cobros/programar-cobros-facturar",
+          "cobros/ver-metricas-cobros",
+          "cobros/calendario-cobros",
+          "cobros/lista-cobros",
+          "cobros/configurar-recibo-cobro"
         ]
       },
       {
@@ -119,34 +67,6 @@
           "facturacion/configurar-facturacion-electronica",
           "facturacion/exportar-facturacion-externa",
           "facturacion/excel-facturacion-externa"
-        ]
-      },
-      {
-        "group": "Inventario",
-        "pages": [
-          "inventario/usar-inventario",
-          "inventario/ubicaciones-inventario"
-        ]
-      },
-      {
-        "group": "Integraciones",
-        "pages": [
-          "integraciones/integraciones-inerxia",
-          "integraciones/vincular-whatsapp",
-          "integraciones/metodo-pago-meta",
-          "integraciones/conectar-claude",
-          "integraciones/api-key-smartolt"
-        ]
-      },
-      {
-        "group": "Cobros",
-        "pages": [
-          "cobros/plantilla-whatsapp-factura-pdf",
-          "cobros/programar-cobros-facturar",
-          "cobros/ver-metricas-cobros",
-          "cobros/calendario-cobros",
-          "cobros/lista-cobros",
-          "cobros/configurar-recibo-cobro"
         ]
       },
       {
