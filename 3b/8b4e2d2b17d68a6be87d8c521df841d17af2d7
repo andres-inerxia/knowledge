@@ -1,0 +1,21 @@
+reglas/vencimiento.mdx
+  s_784b81abf8eb0f::t_0c8437a2485fbf 4,33-34
+reglas/mes-de-cobro.mdx
+  s_784b81abf8eb0f::t_0c8437a2485fbf 4,26-35
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "3b8b4e2d2b17d68a6be87d8c521df841d17af2d7",
+  "prompts": {},
+  "sessions": {
+    "s_784b81abf8eb0f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e66cc75a-507a-404f-b129-650f7198def8",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "andres-inerxia <andres@inerxia.co>"
+    }
+  }
+}
